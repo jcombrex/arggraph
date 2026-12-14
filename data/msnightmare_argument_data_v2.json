@@ -1,0 +1,1759 @@
+{
+  "thread": "https://news.ycombinator.com/item?id=50856761",
+  "snapshot": {
+    "archive": "hackernews-plum",
+    "reported_total_comments": 418,
+    "loaded_comments": 172,
+    "included_substantive_comment_nodes": 52,
+    "note": "Curated substantive extraction from comments visible in the 172-comment loaded snapshot; not a full export of all 418 comments."
+  },
+  "nodes": [
+    {
+      "id": "thread",
+      "kind": "thread",
+      "label": "HN thread 50856761: MSNightmare reportedly dead",
+      "author": "g-b-r",
+      "summary": "Original post links social-media statements and a Cybernews recap; it reports death and preceding police raid but does not establish cause of death.",
+      "stance": "source_context",
+      "evidence": "reported_context",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": "all"
+    },
+    {
+      "id": "c_richard",
+      "kind": "comment",
+      "label": "richardwhiuk",
+      "author": "richardwhiuk",
+      "summary": "Proposes a possible sequence linking Microsoft employment, vulnerability discoveries, zero-day releases, dismissal and alleged fentanyl overdose.",
+      "stance": "hypothesis",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50860443",
+      "topics": "timeline;cause;fentanyl"
+    },
+    {
+      "id": "c_porcii",
+      "kind": "comment",
+      "label": "PorciiVorbesc",
+      "author": "PorciiVorbesc",
+      "summary": "Connects job loss, male provider expectations, isolation and self-destructive habits to mental-health vulnerability; speculates about this individual's circumstances.",
+      "stance": "general_argument",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50861022",
+      "topics": "gender;employment"
+    },
+    {
+      "id": "c_bpavuk",
+      "kind": "comment",
+      "label": "bpavuk",
+      "author": "bpavuk",
+      "summary": "Agrees male mental-health problems deserve attention; is gathering stories and data for an interactive project.",
+      "stance": "general_argument",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50861460",
+      "topics": "gender"
+    },
+    {
+      "id": "c_huijzer",
+      "kind": "comment",
+      "label": "huijzer",
+      "author": "huijzer",
+      "summary": "Questions whether prostitution is a common self-destructive habit among software engineers.",
+      "stance": "challenge",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50863053",
+      "topics": "gender"
+    },
+    {
+      "id": "c_dennis",
+      "kind": "comment",
+      "label": "dennis_jeeves2",
+      "author": "dennis_jeeves2",
+      "summary": "Broadens the claim that male mental health is neglected beyond authorities to families and spouses; invokes biology.",
+      "stance": "general_argument",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50865678",
+      "topics": "gender"
+    },
+    {
+      "id": "c_gbr_mh",
+      "kind": "comment",
+      "label": "g-b-r",
+      "author": "g-b-r",
+      "summary": "Rejects the claim that male mental health is never taken seriously by authorities.",
+      "stance": "counterargument",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50865354",
+      "topics": "gender"
+    },
+    {
+      "id": "c_bflesch",
+      "kind": "comment",
+      "label": "bflesch",
+      "author": "bflesch",
+      "summary": "Argues authorities do respond to male violence through security measures, while preventive healthcare and support remain inadequate.",
+      "stance": "qualification",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50863151",
+      "topics": "gender;police"
+    },
+    {
+      "id": "c_shiny",
+      "kind": "comment",
+      "label": "ShinyLeftPad",
+      "author": "ShinyLeftPad",
+      "summary": "Corrects the proposed Microsoft timeline: says no zero-days were released during employment, placing releases before hiring and after dismissal.",
+      "stance": "correction",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50864414",
+      "topics": "timeline"
+    },
+    {
+      "id": "c_zzq",
+      "kind": "comment",
+      "label": "zzq1015",
+      "author": "zzq1015",
+      "summary": "Suggests dismissal may have affected eligibility for permanent residence in Germany/EU; says chronology is unclear.",
+      "stance": "hypothesis",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50863086",
+      "topics": "timeline;immigration"
+    },
+    {
+      "id": "c_bflesch_imm",
+      "kind": "comment",
+      "label": "bflesch",
+      "author": "bflesch",
+      "summary": "Notes he had worked for Microsoft in the UK before relocating to Germany, where his immigration status was temporary again.",
+      "stance": "contextual_claim",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50863151",
+      "topics": "immigration"
+    },
+    {
+      "id": "c_amaccuish",
+      "kind": "comment",
+      "label": "amaccuish",
+      "author": "amaccuish",
+      "summary": "Asks where the fentanyl claim comes from, noting the original announcement does not mention fentanyl or drug use.",
+      "stance": "source_challenge",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50859906",
+      "topics": "fentanyl;evidence"
+    },
+    {
+      "id": "c_yield",
+      "kind": "comment",
+      "label": "yieldcrv",
+      "author": "yieldcrv",
+      "summary": "Says fentanyl claims appear in linked tweets and screenshots originating from Discord.",
+      "stance": "source_attribution",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50862455",
+      "topics": "fentanyl;evidence"
+    },
+    {
+      "id": "c_fshafique",
+      "kind": "comment",
+      "label": "fshafique",
+      "author": "fshafique",
+      "summary": "Suggests, without evidence, that people responsible for a killing might be constructing a narrative.",
+      "stance": "conspiracy_claim",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50860178",
+      "topics": "cause;evidence"
+    },
+    {
+      "id": "c_meowface",
+      "kind": "comment",
+      "label": "meowface",
+      "author": "meowface",
+      "summary": "Challenges the use of 'killers' and asks what evidence supports the claim that he was murdered.",
+      "stance": "evidence_challenge",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50861233",
+      "topics": "cause;evidence"
+    },
+    {
+      "id": "c_notabot",
+      "kind": "comment",
+      "label": "not_a_bot_4sho",
+      "author": "not_a_bot_4sho",
+      "summary": "Calls out conspiracy-first reasoning and asks for evidence behind the claim of killers.",
+      "stance": "evidence_challenge",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50858013",
+      "topics": "cause;evidence"
+    },
+    {
+      "id": "c_neya",
+      "kind": "comment",
+      "label": "neya",
+      "author": "neya",
+      "summary": "Interprets the warning about fabricated stories as suggesting a smear campaign, drawing an analogy with Boeing.",
+      "stance": "hypothesis",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50861645",
+      "topics": "cause;evidence"
+    },
+    {
+      "id": "c_ranger",
+      "kind": "comment",
+      "label": "ranger_danger",
+      "author": "ranger_danger",
+      "summary": "Asks whether the death report itself could be fabricated.",
+      "stance": "question",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50869077",
+      "topics": "cause;evidence"
+    },
+    {
+      "id": "c_cowlevel",
+      "kind": "comment",
+      "label": "cowlevel",
+      "author": "cowlevel",
+      "summary": "Makes a broad claim about US government killings being attributed to fentanyl overdoses.",
+      "stance": "conspiracy_claim",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50862731",
+      "topics": "cause;fentanyl"
+    },
+    {
+      "id": "c_snlwl",
+      "kind": "comment",
+      "label": "snlwl",
+      "author": "snlwl",
+      "summary": "Observes that conflicting accounts and sources make the story difficult to assess.",
+      "stance": "meta_comment",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50862236",
+      "topics": "evidence"
+    },
+    {
+      "id": "c_deadnomore",
+      "kind": "comment",
+      "label": "deadnomore",
+      "author": "deadnomore",
+      "summary": "Offers a personal-experience generalization that security researchers can struggle psychologically; not evidence about this individual.",
+      "stance": "general_argument",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50861537",
+      "topics": "mental_health"
+    },
+    {
+      "id": "c_zzq_iq",
+      "kind": "comment",
+      "label": "zzq1015",
+      "author": "zzq1015",
+      "summary": "Claims very high intelligence can make friendship harder and contribute to social isolation.",
+      "stance": "general_argument",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50863086",
+      "topics": "mental_health"
+    },
+    {
+      "id": "c_rootaxis",
+      "kind": "comment",
+      "label": "root_axis",
+      "author": "root_axis",
+      "summary": "Counters that high IQ is associated with stronger social skills, challenging the simple isolation claim.",
+      "stance": "counterargument",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50863277",
+      "topics": "mental_health"
+    },
+    {
+      "id": "c_carlitos",
+      "kind": "comment",
+      "label": "CarlitosHighway",
+      "author": "CarlitosHighway",
+      "summary": "Speculates about a relationship between security research, troubled personalities and anime-related subcultures.",
+      "stance": "speculation",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50873859",
+      "topics": "culture;mental_health"
+    },
+    {
+      "id": "c_tired",
+      "kind": "comment",
+      "label": "TiredOfLife",
+      "author": "TiredOfLife",
+      "summary": "Challenges the description of anime imagery and suggests a narrower interpretation of the imagery being discussed.",
+      "stance": "qualification",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50866738",
+      "topics": "culture"
+    },
+    {
+      "id": "c_lr",
+      "kind": "comment",
+      "label": "lr1970",
+      "author": "lr1970",
+      "summary": "Invokes the death of Ian Murdock after a police confrontation as an analogy for suspicion in this case.",
+      "stance": "analogy",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50862544",
+      "topics": "cause;police"
+    },
+    {
+      "id": "c_hacker",
+      "kind": "comment",
+      "label": "HackerThemAll",
+      "author": "HackerThemAll",
+      "summary": "Reports that a DNS threat-intelligence filter blocks the linked blog and treats that as a reason not to visit it.",
+      "stance": "security_signal",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50861079",
+      "topics": "website_trust"
+    },
+    {
+      "id": "c_gbr_block",
+      "kind": "comment",
+      "label": "g-b-r",
+      "author": "g-b-r",
+      "summary": "Investigates the blocklist and argues its reset history makes the reason for adding the domain difficult to audit.",
+      "stance": "investigation",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50865354",
+      "topics": "website_trust"
+    },
+    {
+      "id": "c_henry",
+      "kind": "comment",
+      "label": "henry700",
+      "author": "henry700",
+      "summary": "Suggests the site may be blocked because it discusses exploits rather than because it hosts malware.",
+      "stance": "alternative_explanation",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50862308",
+      "topics": "website_trust"
+    },
+    {
+      "id": "c_cerox",
+      "kind": "comment",
+      "label": "ceroxylon",
+      "author": "ceroxylon",
+      "summary": "Points to multiple security services flagging the domain as malicious, countering reassurance based on the blocklist alone.",
+      "stance": "counterargument",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50860430",
+      "topics": "website_trust"
+    },
+    {
+      "id": "c_weare",
+      "kind": "comment",
+      "label": "weare138",
+      "author": "weare138",
+      "summary": "Says the blocklist began blocking the domain shortly before the thread and highlights the timing.",
+      "stance": "contextual_claim",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50859846",
+      "topics": "website_trust"
+    },
+    {
+      "id": "c_sapphic",
+      "kind": "comment",
+      "label": "sapphicsnail",
+      "author": "sapphicsnail",
+      "summary": "Asks whether the implication is an Aaron Swartz-like situation, an accident, or something darker.",
+      "stance": "question",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50859147",
+      "topics": "cause"
+    },
+    {
+      "id": "c_madras",
+      "kind": "comment",
+      "label": "MadrasThorn",
+      "author": "MadrasThorn",
+      "summary": "Says he had read that the researcher spent about €200,000 appealing his firing and faced bad references.",
+      "stance": "contextual_claim",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50859920",
+      "topics": "employment;immigration"
+    },
+    {
+      "id": "c_andor",
+      "kind": "comment",
+      "label": "andor",
+      "author": "andor",
+      "summary": "Counters that €200,000 was reportedly a severance offer, not legal fees, and says he may have refused it to preserve employment for residency.",
+      "stance": "correction",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50863376",
+      "topics": "employment;immigration"
+    },
+    {
+      "id": "c_ddt_movie",
+      "kind": "comment",
+      "label": "ddtaylor",
+      "author": "ddtaylor",
+      "summary": "Compares murder speculation to the plot of Antitrust and starts a side discussion about hacker films.",
+      "stance": "analogy",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50858160",
+      "topics": "culture"
+    },
+    {
+      "id": "c_mike",
+      "kind": "comment",
+      "label": "MikeTheGreat",
+      "author": "MikeTheGreat",
+      "summary": "Questions recent praise for Hackers and contrasts its stylized portrayal with Sneakers' reputation for realism.",
+      "stance": "question",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50859421",
+      "topics": "culture"
+    },
+    {
+      "id": "c_zaub",
+      "kind": "comment",
+      "label": "zaubarari",
+      "author": "zaubarari",
+      "summary": "Argues fentanyl overdoses are much rarer in Europe than in the US; uses this to question the overdose narrative's plausibility.",
+      "stance": "qualification",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50869605",
+      "topics": "fentanyl;geography"
+    },
+    {
+      "id": "c_zak",
+      "kind": "comment",
+      "label": "Zak",
+      "author": "Zak",
+      "summary": "Corrects the claim that fentanyl has no safe use, distinguishing controlled medical use from recreational exposure.",
+      "stance": "qualification",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50858199",
+      "topics": "fentanyl"
+    },
+    {
+      "id": "c_tej",
+      "kind": "comment",
+      "label": "tejohnso",
+      "author": "tejohnso",
+      "summary": "Questions the relevance of a fentanyl discussion because the original post does not establish drug use.",
+      "stance": "relevance_challenge",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50860262",
+      "topics": "fentanyl;evidence"
+    },
+    {
+      "id": "c_ole",
+      "kind": "comment",
+      "label": "olelele",
+      "author": "olelele",
+      "summary": "Says fentanyl is uncommon in the German drug supply; a geographic assertion not substantiated in the comment.",
+      "stance": "qualification",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50869605",
+      "topics": "fentanyl;geography"
+    },
+    {
+      "id": "c_dijit",
+      "kind": "comment",
+      "label": "dijit",
+      "author": "dijit",
+      "summary": "Generalizes about links between hacker culture, drugs and nootropics, then suggests the circumstances are convenient for the US government.",
+      "stance": "speculation",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50869605",
+      "topics": "culture;cause"
+    },
+    {
+      "id": "c_ion",
+      "kind": "comment",
+      "label": "ionwake",
+      "author": "ionwake",
+      "summary": "Argues targeted killing of a uniquely skilled researcher is strategically implausible when AI lowers barriers to exploit development.",
+      "stance": "counterargument",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": "cause;ai"
+    },
+    {
+      "id": "c_bay",
+      "kind": "comment",
+      "label": "bayarearefugee",
+      "author": "bayarearefugee",
+      "summary": "Predicts AI-related tech layoffs could increase drug-related deaths, comparing the risk to western deindustrialization.",
+      "stance": "forecast",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50859077",
+      "topics": "ai;employment;mental_health"
+    },
+    {
+      "id": "c_derek",
+      "kind": "comment",
+      "label": "derektank",
+      "author": "derektank",
+      "summary": "Challenges the deindustrialization analogy by contrasting tech workers' wages, geography and retirement arrangements with manufacturing workers.",
+      "stance": "counterargument",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50859077",
+      "topics": "ai;employment"
+    },
+    {
+      "id": "c_croes",
+      "kind": "comment",
+      "label": "croes",
+      "author": "croes",
+      "summary": "Connects AI-enabled exploit development to the Aaron Swartz case.",
+      "stance": "analogy",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50859009",
+      "topics": "ai;cause"
+    },
+    {
+      "id": "c_1970",
+      "kind": "comment",
+      "label": "1970-01-01",
+      "author": "1970-01-01",
+      "summary": "Says the only demon in the story was Microsoft, while framing the death as an accidental overdose; cause remains unestablished.",
+      "stance": "assertion",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": "employment;cause"
+    },
+    {
+      "id": "c_mannanj",
+      "kind": "comment",
+      "label": "mannanj",
+      "author": "mannanj",
+      "summary": "Invokes another high-profile death and speculates that it too may not have been suicide.",
+      "stance": "analogy",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": "cause"
+    },
+    {
+      "id": "c_tiahura",
+      "kind": "comment",
+      "label": "tiahura",
+      "author": "tiahura",
+      "summary": "Uses a separate corporate harassment case to argue that large technology companies can behave coercively toward critics.",
+      "stance": "analogy",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": "employment"
+    },
+    {
+      "id": "c_sick",
+      "kind": "comment",
+      "label": "sick_of_slop",
+      "author": "sick_of_slop",
+      "summary": "Calls for a boycott of Microsoft and other companies, turning the thread into an activist response.",
+      "stance": "advocacy",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": "employment;politics"
+    },
+    {
+      "id": "c_curiousgal",
+      "kind": "comment",
+      "label": "curiousgal",
+      "author": "curiousgal",
+      "summary": "Asks whether any source actually says the researcher used drugs.",
+      "stance": "evidence_challenge",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": "fentanyl;evidence"
+    },
+    {
+      "id": "c_osrs",
+      "kind": "comment",
+      "label": "OsrsNeedsf2P",
+      "author": "OsrsNeedsf2P",
+      "summary": "Uses a stigmatizing mental-health label to describe the deceased; unsupported personal characterization, not evidence.",
+      "stance": "personal_characterization",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": "mental_health"
+    },
+    {
+      "id": "c_negura",
+      "kind": "comment",
+      "label": "negura",
+      "author": "negura",
+      "summary": "Counters the negative characterization by saying people who knew him recently described him as kind and nice.",
+      "stance": "countertestimony",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": "mental_health"
+    },
+    {
+      "id": "c_gbr_root",
+      "kind": "comment",
+      "label": "g-b-r",
+      "author": "g-b-r",
+      "summary": "Provides a Cybernews recap and links to related Hacker News posts; source-setting comment.",
+      "stance": "source_context",
+      "evidence": "commenter_claim_not_independently_verified",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": "evidence"
+    },
+    {
+      "id": "t_timeline",
+      "kind": "topic",
+      "label": "Microsoft employment and zero-day chronology",
+      "author": "",
+      "summary": "Analyst-created topic cluster.",
+      "stance": "topic",
+      "evidence": "analytical_category",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": ""
+    },
+    {
+      "id": "t_immigration",
+      "kind": "topic",
+      "label": "Employment, severance and German residency",
+      "author": "",
+      "summary": "Analyst-created topic cluster.",
+      "stance": "topic",
+      "evidence": "analytical_category",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": ""
+    },
+    {
+      "id": "t_fentanyl",
+      "kind": "topic",
+      "label": "Fentanyl / overdose narrative and source provenance",
+      "author": "",
+      "summary": "Analyst-created topic cluster.",
+      "stance": "topic",
+      "evidence": "analytical_category",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": ""
+    },
+    {
+      "id": "t_cause",
+      "kind": "topic",
+      "label": "Cause of death, police involvement and foul-play speculation",
+      "author": "",
+      "summary": "Analyst-created topic cluster.",
+      "stance": "topic",
+      "evidence": "analytical_category",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": ""
+    },
+    {
+      "id": "t_gender",
+      "kind": "topic",
+      "label": "Men's mental health, isolation and social expectations",
+      "author": "",
+      "summary": "Analyst-created topic cluster.",
+      "stance": "topic",
+      "evidence": "analytical_category",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": ""
+    },
+    {
+      "id": "t_mental_health",
+      "kind": "topic",
+      "label": "Psychological claims about researchers and intelligence",
+      "author": "",
+      "summary": "Analyst-created topic cluster.",
+      "stance": "topic",
+      "evidence": "analytical_category",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": ""
+    },
+    {
+      "id": "t_ai",
+      "kind": "topic",
+      "label": "AI, employment disruption and security research",
+      "author": "",
+      "summary": "Analyst-created topic cluster.",
+      "stance": "topic",
+      "evidence": "analytical_category",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": ""
+    },
+    {
+      "id": "t_website_trust",
+      "kind": "topic",
+      "label": "Security warnings, blocklists and trust in the linked blog",
+      "author": "",
+      "summary": "Analyst-created topic cluster.",
+      "stance": "topic",
+      "evidence": "analytical_category",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": ""
+    },
+    {
+      "id": "t_culture",
+      "kind": "topic",
+      "label": "Hacker culture, films and anime-related tangents",
+      "author": "",
+      "summary": "Analyst-created topic cluster.",
+      "stance": "topic",
+      "evidence": "analytical_category",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": ""
+    },
+    {
+      "id": "t_evidence",
+      "kind": "topic",
+      "label": "Evidence standards, sourcing and uncertainty",
+      "author": "",
+      "summary": "Analyst-created topic cluster.",
+      "stance": "topic",
+      "evidence": "analytical_category",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": ""
+    },
+    {
+      "id": "t_politics",
+      "kind": "topic",
+      "label": "Corporate power, government and activist responses",
+      "author": "",
+      "summary": "Analyst-created topic cluster.",
+      "stance": "topic",
+      "evidence": "analytical_category",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": ""
+    },
+    {
+      "id": "t_employment",
+      "kind": "topic",
+      "label": "Employment conflict, severance and corporate conduct",
+      "author": "",
+      "summary": "Analyst-created topic cluster.",
+      "stance": "topic",
+      "evidence": "analytical_category",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": ""
+    },
+    {
+      "id": "t_police",
+      "kind": "topic",
+      "label": "Police involvement and institutional response",
+      "author": "",
+      "summary": "Analyst-created topic cluster.",
+      "stance": "topic",
+      "evidence": "analytical_category",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": ""
+    },
+    {
+      "id": "t_geography",
+      "kind": "topic",
+      "label": "Geographic context for drug-market claims",
+      "author": "",
+      "summary": "Analyst-created topic cluster.",
+      "stance": "topic",
+      "evidence": "analytical_category",
+      "url": "https://news.ycombinator.com/item?id=50856761",
+      "topics": ""
+    }
+  ],
+  "edges": [
+    {
+      "source": "c_shiny",
+      "target": "c_richard",
+      "relationship": "attacks_timeline",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_zzq",
+      "target": "c_richard",
+      "relationship": "qualifies_timeline",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_bflesch_imm",
+      "target": "c_zzq",
+      "relationship": "adds_context",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_madras",
+      "target": "c_sapphic",
+      "relationship": "adds_context",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_andor",
+      "target": "c_madras",
+      "relationship": "corrects_amount_and_interpretation",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_porcii",
+      "target": "c_richard",
+      "relationship": "expands_causal_story",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_bpavuk",
+      "target": "c_porcii",
+      "relationship": "supports_general_concern",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_huijzer",
+      "target": "c_porcii",
+      "relationship": "challenges_generalization",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_dennis",
+      "target": "c_porcii",
+      "relationship": "expands_general_claim",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_gbr_mh",
+      "target": "c_porcii",
+      "relationship": "attacks_general_claim",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_bflesch",
+      "target": "c_porcii",
+      "relationship": "qualifies_general_claim",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_rootaxis",
+      "target": "c_zzq_iq",
+      "relationship": "attacks_generalization",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_yield",
+      "target": "c_amaccuish",
+      "relationship": "answers_source_question",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_tej",
+      "target": "c_richard",
+      "relationship": "challenges_relevance_of_drug_claim",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_curiousgal",
+      "target": "c_richard",
+      "relationship": "challenges_drug_use_premise",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_zak",
+      "target": "c_richard",
+      "relationship": "qualifies_fentanyl_claim",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_zaub",
+      "target": "c_richard",
+      "relationship": "qualifies_geographic_plausibility",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_ole",
+      "target": "c_richard",
+      "relationship": "qualifies_geographic_plausibility",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_meowface",
+      "target": "c_fshafique",
+      "relationship": "demands_evidence",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_notabot",
+      "target": "c_fshafique",
+      "relationship": "attacks_conspiracy_framing",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_neya",
+      "target": "c_gbr_root",
+      "relationship": "offers_smear_interpretation",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_cowlevel",
+      "target": "c_fshafique",
+      "relationship": "supports_conspiracy_narrative",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_lr",
+      "target": "c_sapphic",
+      "relationship": "supports_suspicion_by_analogy",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_ion",
+      "target": "c_sapphic",
+      "relationship": "challenges_targeted_killing_hypothesis",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_croes",
+      "target": "c_sapphic",
+      "relationship": "adds_ai_analogy",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_derek",
+      "target": "c_bay",
+      "relationship": "attacks_deindustrialization_analogy",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_hacker",
+      "target": "c_gbr_root",
+      "relationship": "challenges_site_trust",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_gbr_block",
+      "target": "c_hacker",
+      "relationship": "investigates_blocklist_claim",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_henry",
+      "target": "c_hacker",
+      "relationship": "offers_alternative_explanation",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_cerox",
+      "target": "c_gbr_block",
+      "relationship": "challenges_reassurance",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_weare",
+      "target": "c_gbr_block",
+      "relationship": "adds_timing_context",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_negura",
+      "target": "c_osrs",
+      "relationship": "contradicts_characterization",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_tiahura",
+      "target": "c_1970",
+      "relationship": "supports_corporate_critique_by_analogy",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_sick",
+      "target": "c_gbr_root",
+      "relationship": "turns_into_advocacy",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_mike",
+      "target": "c_ddt_movie",
+      "relationship": "expands_cultural_tangent",
+      "basis": "analyst_inferred"
+    },
+    {
+      "source": "c_richard",
+      "target": "t_timeline",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_richard",
+      "target": "t_cause",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_richard",
+      "target": "t_fentanyl",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_richard",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_porcii",
+      "target": "t_gender",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_porcii",
+      "target": "t_employment",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_porcii",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_bpavuk",
+      "target": "t_gender",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_bpavuk",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_huijzer",
+      "target": "t_gender",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_huijzer",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_dennis",
+      "target": "t_gender",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_dennis",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_gbr_mh",
+      "target": "t_gender",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_gbr_mh",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_bflesch",
+      "target": "t_gender",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_bflesch",
+      "target": "t_police",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_bflesch",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_shiny",
+      "target": "t_timeline",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_shiny",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_zzq",
+      "target": "t_timeline",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_zzq",
+      "target": "t_immigration",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_zzq",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_bflesch_imm",
+      "target": "t_immigration",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_bflesch_imm",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_amaccuish",
+      "target": "t_fentanyl",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_amaccuish",
+      "target": "t_evidence",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_amaccuish",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_yield",
+      "target": "t_fentanyl",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_yield",
+      "target": "t_evidence",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_yield",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_fshafique",
+      "target": "t_cause",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_fshafique",
+      "target": "t_evidence",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_fshafique",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_meowface",
+      "target": "t_cause",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_meowface",
+      "target": "t_evidence",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_meowface",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_notabot",
+      "target": "t_cause",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_notabot",
+      "target": "t_evidence",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_notabot",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_neya",
+      "target": "t_cause",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_neya",
+      "target": "t_evidence",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_neya",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_ranger",
+      "target": "t_cause",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_ranger",
+      "target": "t_evidence",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_ranger",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_cowlevel",
+      "target": "t_cause",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_cowlevel",
+      "target": "t_fentanyl",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_cowlevel",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_snlwl",
+      "target": "t_evidence",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_snlwl",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_deadnomore",
+      "target": "t_mental_health",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_deadnomore",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_zzq_iq",
+      "target": "t_mental_health",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_zzq_iq",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_rootaxis",
+      "target": "t_mental_health",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_rootaxis",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_carlitos",
+      "target": "t_culture",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_carlitos",
+      "target": "t_mental_health",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_carlitos",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_tired",
+      "target": "t_culture",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_tired",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_lr",
+      "target": "t_cause",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_lr",
+      "target": "t_police",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_lr",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_hacker",
+      "target": "t_website_trust",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_hacker",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_gbr_block",
+      "target": "t_website_trust",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_gbr_block",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_henry",
+      "target": "t_website_trust",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_henry",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_cerox",
+      "target": "t_website_trust",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_cerox",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_weare",
+      "target": "t_website_trust",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_weare",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_sapphic",
+      "target": "t_cause",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_sapphic",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_madras",
+      "target": "t_employment",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_madras",
+      "target": "t_immigration",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_madras",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_andor",
+      "target": "t_employment",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_andor",
+      "target": "t_immigration",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_andor",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_ddt_movie",
+      "target": "t_culture",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_ddt_movie",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_mike",
+      "target": "t_culture",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_mike",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_zaub",
+      "target": "t_fentanyl",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_zaub",
+      "target": "t_geography",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_zaub",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_zak",
+      "target": "t_fentanyl",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_zak",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_tej",
+      "target": "t_fentanyl",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_tej",
+      "target": "t_evidence",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_tej",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_ole",
+      "target": "t_fentanyl",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_ole",
+      "target": "t_geography",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_ole",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_dijit",
+      "target": "t_culture",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_dijit",
+      "target": "t_cause",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_dijit",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_ion",
+      "target": "t_cause",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_ion",
+      "target": "t_ai",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_ion",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_bay",
+      "target": "t_ai",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_bay",
+      "target": "t_employment",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_bay",
+      "target": "t_mental_health",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_bay",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_derek",
+      "target": "t_ai",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_derek",
+      "target": "t_employment",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_derek",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_croes",
+      "target": "t_ai",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_croes",
+      "target": "t_cause",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_croes",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_1970",
+      "target": "t_employment",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_1970",
+      "target": "t_cause",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_1970",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_mannanj",
+      "target": "t_cause",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_mannanj",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_tiahura",
+      "target": "t_employment",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_tiahura",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_sick",
+      "target": "t_employment",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_sick",
+      "target": "t_politics",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_sick",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_curiousgal",
+      "target": "t_fentanyl",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_curiousgal",
+      "target": "t_evidence",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_curiousgal",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_osrs",
+      "target": "t_mental_health",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_osrs",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_negura",
+      "target": "t_mental_health",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_negura",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    },
+    {
+      "source": "c_gbr_root",
+      "target": "t_evidence",
+      "relationship": "about",
+      "basis": "analyst_coded"
+    },
+    {
+      "source": "c_gbr_root",
+      "target": "thread",
+      "relationship": "in_thread",
+      "basis": "source_membership"
+    }
+  ]
+}

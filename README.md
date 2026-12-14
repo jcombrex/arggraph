@@ -1,24 +1,16 @@
-# MSNightmare Hacker News argument graph
+# MSNightmare HN argument genealogy — v2
 
-Files:
-- `msnightmare_hn_argument_graph.graphml`: directed GraphML for Gephi, yEd, Cytoscape, etc.
-- `msnightmare_hn_nodes.csv`: node table.
-- `msnightmare_hn_edges.csv`: edge table.
+Files: GraphML for Gephi/yEd/Cytoscape; node and edge CSVs; JSON for further processing.
 
-## Scope and method
-This is a curated, evidence-aware graph built from visible comment text and reply branches in the archived Hacker News mirror for item 50856761. It is not a complete scrape of every comment. The archive page reported 380 comments at retrieval; many are hidden, flagged, collapsed, or not included in the selected branches.
+Coverage: the archive snapshot reported 418 total comments and 172 loaded. This graph contains 51 substantive comment nodes selected from those visible comments, 14 analyst-created topic nodes, and the root thread. It is not a full export of all 418 comments or a verbatim transcript of all 172 loaded comments. Deleted/flagged/collapsed comments may be missing.
 
-Comment nodes use the original HN item/comment IDs surfaced by the mirror in their URLs. Topic nodes group discussion strands. Edges distinguish:
-- `reply_to`: reply-tree relation explicitly shown by the archive.
-- `attacks`, `qualifies`, `offers_alternative_explanation`, etc.: analytical relations inferred from the content, not platform metadata.
-- `about`: a comment's topic assignment.
+Graph semantics:
+- Comment nodes represent substantive contributions by commenters.
+- Topic nodes cluster related claims.
+- `about` assigns a comment to a topic; `in_thread` connects it to the story.
+- Other edge types are analyst-inferred logical relationships, not HN reply metadata.
+- Reply nesting is not fully encoded because the archive's rendered list does not expose a complete parent ID for every loaded comment.
 
-## Important epistemic cautions
-The thread contains unverified and sometimes contradictory claims about the cause and circumstances of death, employment chronology, immigration, and drug use. The graph records what commenters said, not whether it is true. In particular, fentanyl use/overdose, foul play, and causal responsibility are not established by this discussion. General arguments about mental health or AI-driven unemployment should not be read as explanations of this individual's death.
+Evidence discipline: comment nodes are labelled `commenter_claim_not_independently_verified`. This graph maps what people argued, not what happened. It does not establish cause of death, drug use, foul play, police responsibility, employment chronology, or immigration consequences. Repetition and popularity are not corroboration.
 
-## Suggested Gephi styling
-- Node shape/color by `kind`: comments vs topics.
-- Node size by degree.
-- Edge color by `edge_type`: reply-tree vs analytical relation.
-- Filter by topic nodes or search authors.
-- Use the `url` node attribute to open the corresponding comment page.
+Gephi suggestions: style nodes by `kind`; filter by `stance` or `evidence`; filter edges by `relationship`; size by degree/PageRank only as a measure of discussion centrality, not truth or credibility. Open `url` for source comments where exact IDs were resolved.
