@@ -9,13 +9,14 @@
 <body>
 <header>
   <h1>arggraph <span class="v">v2</span></h1>
-  <p class="sub">MSNightmare HN argument genealogy — item <a href="https://news.ycombinator.com/item?id=50856761">50856761</a> · snapshot: 418 reported comments, 172 loaded, 52 substantive nodes included</p>
+  <p class="sub">MSNightmare HN argument genealogy — item <a href="https://news.ycombinator.com/item?id=50856761">50856761</a> · snapshot: 418 reported comments, 172 loaded, 52 substantive nodes included · original comment text fetched live from the HN Algolia API</p>
   <p class="warn">Every comment node is labelled <code>commenter_claim_not_independently_verified</code>. This graph maps what people argued, <strong>not what happened</strong>. It does not establish cause of death, drug use, foul play, police responsibility, employment chronology, or immigration consequences. Repetition and popularity are not corroboration.</p>
 </header>
 
 <div id="controls">
   <input id="search" type="search" placeholder="filter by author, label, stance, summary…">
   <select id="stance"><option value="">all stances</option></select>
+  <label class="toggle"><input type="checkbox" id="labels"> labels</label>
   <div id="topicbar"></div>
   <div id="legend"></div>
 </div>
@@ -26,6 +27,11 @@
   <button id="close" aria-label="close">×</button>
   <h2 id="d-label"></h2>
   <p class="meta" id="d-meta"></p>
+  <div id="d-comment" class="comment hidden">
+    <div class="chead" id="d-chead"></div>
+    <div id="d-ctext"></div>
+    <p class="meta" id="d-cnote"></p>
+  </div>
   <p id="d-summary"></p>
   <p class="meta" id="d-topics"></p>
   <p id="d-edges"></p>
@@ -36,7 +42,8 @@
   <span id="stats"></span> · source data: <a href="data/msnightmare_argument_nodes_v2.csv">nodes.csv</a>,
   <a href="data/msnightmare_argument_edges_v2.csv">edges.csv</a>,
   <a href="data/msnightmare_argument_genealogy_v2.graphml">graphml</a>,
-  <a href="data/msnightmare_argument_data_v2.json">json</a> ·
+  <a href="data/msnightmare_argument_data_v2.json">json</a>,
+  <a href="data/hn_comments.json">hn_comments.json</a> ·
   <a href="https://github.com/jcombrex/arggraph">github</a>
 </footer>
 

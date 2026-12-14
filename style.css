@@ -38,6 +38,8 @@ h1 .v { font-size: 13px; color: var(--accent); vertical-align: super; letter-spa
   background: var(--panel); border: 1px solid var(--line); color: var(--text);
   border-radius: 6px; padding: 6px 8px; font-size: 13px; max-width: 180px;
 }
+.toggle { font-size: 12px; color: var(--dim); user-select: none; display: flex; gap: 4px; align-items: center; }
+.toggle input { accent-color: var(--accent); }
 #topicbar { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip {
   background: var(--panel); border: 1px solid var(--line); color: var(--dim);
@@ -52,17 +54,22 @@ h1 .v { font-size: 13px; color: var(--accent); vertical-align: super; letter-spa
 }
 #board { display: block; width: 100%; height: calc(100vh - 300px); min-height: 420px; background: var(--bg); cursor: grab; }
 #board:active { cursor: grabbing; }
+#board.nolabels .node text { display: none; }
 .node { cursor: pointer; }
+.node circle { transition: r 0.12s ease, opacity 0.12s ease; }
+.node:hover circle { stroke: var(--text); stroke-width: 2; }
+.node.selected circle { stroke: var(--accent); stroke-width: 2.5; }
 .node text {
   fill: var(--text); font-size: 10px; pointer-events: none;
   paint-order: stroke; stroke: var(--bg); stroke-width: 3px;
 }
-.node.dimmed { opacity: 0.12; }
-.edge { stroke: #3a4149; stroke-width: 1; fill: none; opacity: 0.7; }
-.edge.dimmed { opacity: 0.05; }
+.node.dimmed { opacity: 0.1; }
+.edge { stroke: #3a4149; stroke-width: 1; fill: none; opacity: 0.55; }
+.edge.dimmed { opacity: 0.04; }
 .edge.in_thread { stroke: #21262d; stroke-dasharray: 2 4; }
+.edge.hl { opacity: 1; stroke-width: 2; }
 #detail {
-  position: fixed; top: 70px; right: 16px; width: 340px; max-width: calc(100vw - 32px);
+  position: fixed; top: 70px; right: 16px; width: 380px; max-width: calc(100vw - 32px);
   background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
   padding: 14px 16px; box-shadow: 0 8px 30px rgba(0,0,0,.5); z-index: 10;
   max-height: calc(100vh - 130px); overflow-y: auto;
@@ -71,8 +78,21 @@ h1 .v { font-size: 13px; color: var(--accent); vertical-align: super; letter-spa
 #detail h2 { margin: 0 18px 6px 0; font-size: 15px; word-break: break-word; }
 #detail .meta { color: var(--dim); font-size: 12px; margin: 0 0 8px; }
 #detail p { font-size: 13px; white-space: pre-wrap; }
+#d-summary { color: #c9d1d9; }
 #d-edges { color: var(--dim); font-size: 12px; }
 #d-url { color: var(--thread); word-break: break-all; font-size: 12px; }
+.comment {
+  background: #0a0e14; border: 1px solid var(--line); border-radius: 6px;
+  padding: 10px 12px; margin: 0 0 10px; font-size: 13px;
+}
+.comment.hidden { display: none; }
+.comment .chead { color: var(--dim); font-size: 12px; margin-bottom: 6px; }
+.comment .chead a { color: var(--thread); }
+#d-ctext { line-height: 1.55; }
+#d-ctext p { margin: 0 0 8px; white-space: normal; }
+#d-ctext a { color: var(--thread); word-break: break-all; }
+#d-ctext i, #d-ctext pre { color: var(--dim); }
+#d-cnote { margin: 6px 0 0; }
 #close {
   position: absolute; top: 6px; right: 10px; background: none; border: none;
   color: var(--dim); font-size: 20px; cursor: pointer;
@@ -89,7 +109,7 @@ footer a { color: var(--thread); }
   #controls { padding: 10px 14px; }
   #search { width: 100%; }
   #stance { max-width: 100%; }
-  #board { height: calc(100vh - 360px); min-height: 320px; }
-  #detail { top: auto; bottom: 46px; right: 8px; width: calc(100vw - 16px); max-height: 60vh; }
+  #board { height: calc(100vh - 380px); min-height: 300px; }
+  #detail { top: auto; bottom: 46px; right: 8px; width: calc(100vw - 16px); max-height: 62vh; }
   footer { padding: 8px 14px; }
 }
