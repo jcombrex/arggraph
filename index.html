@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arggraph — MSNightmare HN argument graph</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>arggraph</h1>
+  <p class="sub">MSNightmare Hacker News argument graph — item <a href="https://news.ycombinator.com/item?id=50856761">50856761</a></p>
+  <p class="warn">Curated evidence-aware graph from visible comments. It records what commenters <em>said</em>, not whether it is true. Fentanyl use/overdose, foul play, and causal responsibility are <strong>not established</strong> by this discussion.</p>
+</header>
+
+<div id="controls">
+  <input id="search" type="search" placeholder="filter by author, label, evidence status…">
+  <div id="topicbar"></div>
+  <div id="legend"></div>
+</div>
+
+<svg id="board" xmlns="http://www.w3.org/2000/svg"></svg>
+
+<aside id="detail" class="hidden">
+  <button id="close" aria-label="close">×</button>
+  <h2 id="d-label"></h2>
+  <p class="meta" id="d-meta"></p>
+  <p id="d-summary"></p>
+  <p id="d-edges"></p>
+  <p><a id="d-url" target="_blank" rel="noopener"></a></p>
+</aside>
+
+<footer>
+  <span id="stats"></span> · source data: <a href="data/msnightmare_hn_nodes.csv">nodes.csv</a>,
+  <a href="data/msnightmare_hn_edges.csv">edges.csv</a>,
+  <a href="data/msnightmare_hn_argument_graph.graphml">graphml</a> ·
+  <a href="https://github.com/jcombrex/arggraph">github</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

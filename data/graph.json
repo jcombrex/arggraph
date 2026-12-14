@@ -1,0 +1,644 @@
+{
+ "nodes": [
+  {
+   "id": "thread",
+   "kind": "thread",
+   "label": "Original HN thread: MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+   "author": "g-b-r",
+   "summary": "The post links social-media statements and a Cybernews recap; it does not itself establish a cause of death.",
+   "evidence_status": "reported_context",
+   "url": "https://news.ycombinator.com/item?id=50856761"
+  },
+  {
+   "id": "c_richard",
+   "kind": "comment",
+   "label": "Proposes a sequence: Microsoft employment, vulnerability discovery, zero-day releases, firing, then alleged fentanyl overdose.",
+   "author": "richardwhiuk",
+   "summary": "Question framed as a tentative reconstruction, not an asserted verified timeline.",
+   "evidence_status": "hypothesis",
+   "url": "https://news.ycombinator.com/item?id=50860443"
+  },
+  {
+   "id": "c_shiny",
+   "kind": "comment",
+   "label": "Corrects the sequence: says no zero-days were released during employment; places releases before hiring and after dismissal.",
+   "author": "ShinyLeftPad",
+   "summary": "Direct factual counterclaim; still a commenter assertion requiring independent verification.",
+   "evidence_status": "correction",
+   "url": "https://news.ycombinator.com/item?id=50860443"
+  },
+  {
+   "id": "c_zzq",
+   "kind": "comment",
+   "label": "Suggests dismissal may have affected permanent-residency prospects; says timing of dismissal and zero-day releases is unclear.",
+   "author": "zzq1015",
+   "summary": "Offers an alternative timeline and an immigration-related causal hypothesis.",
+   "evidence_status": "hypothesis",
+   "url": "https://news.ycombinator.com/item?id=50860443"
+  },
+  {
+   "id": "c_porcii",
+   "kind": "comment",
+   "label": "Argues job loss, provider expectations, isolation and poor support can compound men's mental-health risks.",
+   "author": "PorciiVorbesc",
+   "summary": "General social/psychological explanation applied to this case; includes unsupported assumptions about the individual's circumstances.",
+   "evidence_status": "general_argument",
+   "url": "https://news.ycombinator.com/item?id=50860443"
+  },
+  {
+   "id": "c_amaccuish",
+   "kind": "comment",
+   "label": "Asks where the fentanyl claim comes from, noting the original post does not mention it.",
+   "author": "amaccuish",
+   "summary": "Challenges provenance and relevance of a prominent claim.",
+   "evidence_status": "source_challenge",
+   "url": "https://news.ycombinator.com/item?id=50859906"
+  },
+  {
+   "id": "c_yield",
+   "kind": "comment",
+   "label": "Says fentanyl claims appear in linked tweets and screenshots from Discord.",
+   "author": "yieldcrv",
+   "summary": "Identifies a second-hand source chain; does not independently verify the claim.",
+   "evidence_status": "source_attribution",
+   "url": "https://news.ycombinator.com/item?id=50859906"
+  },
+  {
+   "id": "c_neya",
+   "kind": "comment",
+   "label": "Reads the warning about fabricated stories as suggesting a smear campaign, comparing it to another case.",
+   "author": "neya",
+   "summary": "Alternative interpretation of the linked statement; speculative.",
+   "evidence_status": "hypothesis",
+   "url": "https://news.ycombinator.com/item?id=50859906"
+  },
+  {
+   "id": "c_ddt_fent",
+   "kind": "comment",
+   "label": "Makes a broad warning that fentanyl contaminates illicit drug supplies and recommends testing strips.",
+   "author": "ddtaylor",
+   "summary": "Broad public-health claim; overgeneralized wording is challenged in replies.",
+   "evidence_status": "general_argument",
+   "url": "https://news.ycombinator.com/item?id=50858090"
+  },
+  {
+   "id": "c_zak",
+   "kind": "comment",
+   "label": "Qualifies the fentanyl warning: fentanyl is used clinically; danger depends heavily on dose and context.",
+   "author": "Zak",
+   "summary": "Corrects the claim that fentanyl has no safe use, distinguishing medical from recreational exposure.",
+   "evidence_status": "qualification",
+   "url": "https://news.ycombinator.com/item?id=50858090"
+  },
+  {
+   "id": "c_tej",
+   "kind": "comment",
+   "label": "Asks why the fentanyl warning is relevant because neither the post nor the available evidence establishes drug use.",
+   "author": "tejohnso",
+   "summary": "Challenges relevance and the premise that this individual used fentanyl.",
+   "evidence_status": "relevance_challenge",
+   "url": "https://news.ycombinator.com/item?id=50858090"
+  },
+  {
+   "id": "c_zaub",
+   "kind": "comment",
+   "label": "Says fentanyl overdoses are rare in Europe compared with the United States.",
+   "author": "zaubarari",
+   "summary": "Geographical qualification; numerical comparison is not sourced in the comment.",
+   "evidence_status": "qualification",
+   "url": "https://news.ycombinator.com/item?id=50858090"
+  },
+  {
+   "id": "c_ole",
+   "kind": "comment",
+   "label": "Says fentanyl is very uncommon in the German drug supply.",
+   "author": "olelele",
+   "summary": "Geographical qualification; unsupported within the thread itself.",
+   "evidence_status": "qualification",
+   "url": "https://news.ycombinator.com/item?id=50858090"
+  },
+  {
+   "id": "c_sapphic",
+   "kind": "comment",
+   "label": "Asks whether commenters are implying an Aaron Swartz-like situation, an accident, or something darker.",
+   "author": "sapphicsnail",
+   "summary": "Explicitly surfaces competing interpretations without endorsing one.",
+   "evidence_status": "question",
+   "url": "https://news.ycombinator.com/item?id=50859147"
+  },
+  {
+   "id": "c_madras",
+   "kind": "comment",
+   "label": "Mentions reported legal expenses and potentially bad employment references; says circumstances seemed bleak.",
+   "author": "MadrasThorn",
+   "summary": "Economic/legal context based on what commenter had read; does not establish cause of death.",
+   "evidence_status": "contextual_claim",
+   "url": "https://news.ycombinator.com/item?id=50859147"
+  },
+  {
+   "id": "c_lr",
+   "kind": "comment",
+   "label": "Invokes the death of Ian Murdock after a police confrontation as a comparison.",
+   "author": "lr1970",
+   "summary": "Analogy used to raise suspicion; analogy is not evidence about this case.",
+   "evidence_status": "analogy",
+   "url": "https://news.ycombinator.com/item?id=50856761"
+  },
+  {
+   "id": "c_ion",
+   "kind": "comment",
+   "label": "Argues a conspiracy to kill a researcher seems strategically implausible in an era when AI lowers barriers to exploit development.",
+   "author": "ionwake",
+   "summary": "Counterargument to murder speculation based on a strategic-incentive argument.",
+   "evidence_status": "counterargument",
+   "url": "https://news.ycombinator.com/item?id=50856761"
+  },
+  {
+   "id": "c_bay",
+   "kind": "comment",
+   "label": "Predicts AI-driven job losses could increase drug-related deaths among tech workers, comparing this with deindustrialization.",
+   "author": "bayarearefugee",
+   "summary": "Broad structural forecast; not evidence about the individual's death.",
+   "evidence_status": "general_argument",
+   "url": "https://news.ycombinator.com/item?id=50858422"
+  },
+  {
+   "id": "c_derek",
+   "kind": "comment",
+   "label": "Counters the deindustrialization analogy by contrasting tech workers' wages, geography and retirement arrangements with manufacturing workers.",
+   "author": "derektank",
+   "summary": "Challenges the analogy and the implied scale of vulnerability.",
+   "evidence_status": "counterargument",
+   "url": "https://news.ycombinator.com/item?id=50858422"
+  },
+  {
+   "id": "c_croes",
+   "kind": "comment",
+   "label": "Says AI may accelerate exploit development and recalls the Aaron Swartz case.",
+   "author": "croes",
+   "summary": "Connects AI and security research to broader concerns about institutional pressure.",
+   "evidence_status": "analogy",
+   "url": "https://news.ycombinator.com/item?id=50859009"
+  },
+  {
+   "id": "c_hacker",
+   "kind": "comment",
+   "label": "Reports that a security DNS filter blocks the linked blog and declines to open it.",
+   "author": "HackerThemAll",
+   "summary": "Treats a blocklist warning as a reason for caution.",
+   "evidence_status": "security_signal",
+   "url": "https://news.ycombinator.com/item?id=50859587"
+  },
+  {
+   "id": "c_gbr",
+   "kind": "comment",
+   "label": "Investigates the blocklist and criticizes its repository history because the reason for adding the domain is not traceable.",
+   "author": "g-b-r",
+   "summary": "Argues that opaque blocklist provenance weakens confidence in the warning; does not prove the site is safe.",
+   "evidence_status": "investigation",
+   "url": "https://news.ycombinator.com/item?id=50859587"
+  },
+  {
+   "id": "c_henry",
+   "kind": "comment",
+   "label": "Suggests the block may be triggered by exploit-related content rather than malware.",
+   "author": "henry700",
+   "summary": "Alternative explanation for the security warning; not a malware analysis.",
+   "evidence_status": "alternative_explanation",
+   "url": "https://news.ycombinator.com/item?id=50859587"
+  },
+  {
+   "id": "c_weare",
+   "kind": "comment",
+   "label": "Says the domain was added to the blocklist recently and points to a mirror of the list.",
+   "author": "weare138",
+   "summary": "Timing observation offered as context; does not establish why the domain was listed.",
+   "evidence_status": "contextual_claim",
+   "url": "https://news.ycombinator.com/item?id=50859587"
+  },
+  {
+   "id": "c_ddt_movie",
+   "kind": "comment",
+   "label": "Compares murder speculation to the plot of Antitrust and calls it part of an unofficial hacker-film trilogy.",
+   "author": "ddtaylor",
+   "summary": "Pop-culture analogy; not evidence for the murder hypothesis.",
+   "evidence_status": "tangent",
+   "url": "https://news.ycombinator.com/item?id=50858160"
+  },
+  {
+   "id": "c_mike",
+   "kind": "comment",
+   "label": "Asks why Hackers is being praised, contrasting its stylized portrayal with Sneakers' reputation for realism.",
+   "author": "MikeTheGreat",
+   "summary": "Starts a substantial side debate about hacker-film culture.",
+   "evidence_status": "tangent",
+   "url": "https://news.ycombinator.com/item?id=50858160"
+  },
+  {
+   "id": "c_carlitos",
+   "kind": "comment",
+   "label": "Asks whether security research, troubled personalities and identification with anime characters are psychologically correlated.",
+   "author": "CarlitosHighway",
+   "summary": "Speculative generalization and topic drift; no research evidence supplied in the comment.",
+   "evidence_status": "tangent",
+   "url": "https://news.ycombinator.com/item?id=50856761"
+  },
+  {
+   "id": "c_snlwl",
+   "kind": "comment",
+   "label": "Observes that conflicting sources and claims make the story confusing and curiosity-provoking.",
+   "author": "snlwl",
+   "summary": "Meta-comment on uncertainty and information quality.",
+   "evidence_status": "meta_comment",
+   "url": "https://news.ycombinator.com/item?id=50858180"
+  },
+  {
+   "id": "t_timeline",
+   "kind": "topic",
+   "label": "Microsoft employment and vulnerability timeline",
+   "author": "",
+   "summary": "",
+   "evidence_status": "topic",
+   "url": ""
+  },
+  {
+   "id": "t_immigration",
+   "kind": "topic",
+   "label": "Employment, legal costs and German residency",
+   "author": "",
+   "summary": "",
+   "evidence_status": "topic",
+   "url": ""
+  },
+  {
+   "id": "t_fent",
+   "kind": "topic",
+   "label": "Fentanyl / overdose narrative",
+   "author": "",
+   "summary": "",
+   "evidence_status": "topic",
+   "url": ""
+  },
+  {
+   "id": "t_cause",
+   "kind": "topic",
+   "label": "Cause of death and foul-play speculation",
+   "author": "",
+   "summary": "",
+   "evidence_status": "topic",
+   "url": ""
+  },
+  {
+   "id": "t_gender",
+   "kind": "topic",
+   "label": "Men's mental health, isolation and provider expectations",
+   "author": "",
+   "summary": "",
+   "evidence_status": "topic",
+   "url": ""
+  },
+  {
+   "id": "t_ai",
+   "kind": "topic",
+   "label": "AI, employment and tech-sector vulnerability",
+   "author": "",
+   "summary": "",
+   "evidence_status": "topic",
+   "url": ""
+  },
+  {
+   "id": "t_site",
+   "kind": "topic",
+   "label": "Security warning and trust in the linked website",
+   "author": "",
+   "summary": "",
+   "evidence_status": "topic",
+   "url": ""
+  },
+  {
+   "id": "t_culture",
+   "kind": "topic",
+   "label": "Hacker films, identity and cultural tangents",
+   "author": "",
+   "summary": "",
+   "evidence_status": "topic",
+   "url": ""
+  },
+  {
+   "id": "t_evidence",
+   "kind": "topic",
+   "label": "Evidence quality, sourcing and uncertainty",
+   "author": "",
+   "summary": "",
+   "evidence_status": "topic",
+   "url": ""
+  }
+ ],
+ "edges": [
+  {
+   "source": "c_richard",
+   "target": "t_timeline",
+   "relationship": "about"
+  },
+  {
+   "source": "c_shiny",
+   "target": "t_timeline",
+   "relationship": "about"
+  },
+  {
+   "source": "c_zzq",
+   "target": "t_timeline",
+   "relationship": "about"
+  },
+  {
+   "source": "c_zzq",
+   "target": "t_immigration",
+   "relationship": "about"
+  },
+  {
+   "source": "c_madras",
+   "target": "t_immigration",
+   "relationship": "about"
+  },
+  {
+   "source": "c_porcii",
+   "target": "t_gender",
+   "relationship": "about"
+  },
+  {
+   "source": "c_porcii",
+   "target": "t_ai",
+   "relationship": "related_to"
+  },
+  {
+   "source": "c_amaccuish",
+   "target": "t_fent",
+   "relationship": "about"
+  },
+  {
+   "source": "c_yield",
+   "target": "t_fent",
+   "relationship": "about"
+  },
+  {
+   "source": "c_neya",
+   "target": "t_fent",
+   "relationship": "about"
+  },
+  {
+   "source": "c_ddt_fent",
+   "target": "t_fent",
+   "relationship": "about"
+  },
+  {
+   "source": "c_zak",
+   "target": "t_fent",
+   "relationship": "about"
+  },
+  {
+   "source": "c_tej",
+   "target": "t_fent",
+   "relationship": "about"
+  },
+  {
+   "source": "c_zaub",
+   "target": "t_fent",
+   "relationship": "about"
+  },
+  {
+   "source": "c_ole",
+   "target": "t_fent",
+   "relationship": "about"
+  },
+  {
+   "source": "c_sapphic",
+   "target": "t_cause",
+   "relationship": "about"
+  },
+  {
+   "source": "c_lr",
+   "target": "t_cause",
+   "relationship": "about"
+  },
+  {
+   "source": "c_ion",
+   "target": "t_cause",
+   "relationship": "about"
+  },
+  {
+   "source": "c_bay",
+   "target": "t_ai",
+   "relationship": "about"
+  },
+  {
+   "source": "c_derek",
+   "target": "t_ai",
+   "relationship": "about"
+  },
+  {
+   "source": "c_croes",
+   "target": "t_ai",
+   "relationship": "about"
+  },
+  {
+   "source": "c_hacker",
+   "target": "t_site",
+   "relationship": "about"
+  },
+  {
+   "source": "c_gbr",
+   "target": "t_site",
+   "relationship": "about"
+  },
+  {
+   "source": "c_henry",
+   "target": "t_site",
+   "relationship": "about"
+  },
+  {
+   "source": "c_weare",
+   "target": "t_site",
+   "relationship": "about"
+  },
+  {
+   "source": "c_ddt_movie",
+   "target": "t_culture",
+   "relationship": "about"
+  },
+  {
+   "source": "c_mike",
+   "target": "t_culture",
+   "relationship": "about"
+  },
+  {
+   "source": "c_carlitos",
+   "target": "t_culture",
+   "relationship": "about"
+  },
+  {
+   "source": "c_snlwl",
+   "target": "t_evidence",
+   "relationship": "about"
+  },
+  {
+   "source": "c_amaccuish",
+   "target": "t_evidence",
+   "relationship": "about"
+  },
+  {
+   "source": "c_shiny",
+   "target": "c_richard",
+   "relationship": "attacks"
+  },
+  {
+   "source": "c_zzq",
+   "target": "c_richard",
+   "relationship": "qualifies"
+  },
+  {
+   "source": "c_porcii",
+   "target": "c_richard",
+   "relationship": "expands"
+  },
+  {
+   "source": "c_yield",
+   "target": "c_amaccuish",
+   "relationship": "answers_source_question"
+  },
+  {
+   "source": "c_neya",
+   "target": "c_amaccuish",
+   "relationship": "offers_alternative_interpretation"
+  },
+  {
+   "source": "c_zak",
+   "target": "c_ddt_fent",
+   "relationship": "qualifies"
+  },
+  {
+   "source": "c_tej",
+   "target": "c_ddt_fent",
+   "relationship": "attacks_relevance"
+  },
+  {
+   "source": "c_zaub",
+   "target": "c_ddt_fent",
+   "relationship": "qualifies"
+  },
+  {
+   "source": "c_ole",
+   "target": "c_ddt_fent",
+   "relationship": "qualifies"
+  },
+  {
+   "source": "c_madras",
+   "target": "c_sapphic",
+   "relationship": "adds_context"
+  },
+  {
+   "source": "c_lr",
+   "target": "c_sapphic",
+   "relationship": "supports_suspicion_by_analogy"
+  },
+  {
+   "source": "c_ion",
+   "target": "c_sapphic",
+   "relationship": "challenges_suspicion"
+  },
+  {
+   "source": "c_derek",
+   "target": "c_bay",
+   "relationship": "attacks_analogy"
+  },
+  {
+   "source": "c_gbr",
+   "target": "c_hacker",
+   "relationship": "challenges_inference"
+  },
+  {
+   "source": "c_henry",
+   "target": "c_hacker",
+   "relationship": "offers_alternative_explanation"
+  },
+  {
+   "source": "c_weare",
+   "target": "c_hacker",
+   "relationship": "adds_context"
+  },
+  {
+   "source": "c_mike",
+   "target": "c_ddt_movie",
+   "relationship": "expands_tangent"
+  },
+  {
+   "source": "c_shiny",
+   "target": "c_richard",
+   "relationship": "reply_to"
+  },
+  {
+   "source": "c_zzq",
+   "target": "c_richard",
+   "relationship": "reply_to"
+  },
+  {
+   "source": "c_porcii",
+   "target": "c_richard",
+   "relationship": "reply_to"
+  },
+  {
+   "source": "c_yield",
+   "target": "c_amaccuish",
+   "relationship": "reply_to"
+  },
+  {
+   "source": "c_neya",
+   "target": "c_amaccuish",
+   "relationship": "reply_to"
+  },
+  {
+   "source": "c_zak",
+   "target": "c_ddt_fent",
+   "relationship": "reply_to"
+  },
+  {
+   "source": "c_tej",
+   "target": "c_ddt_fent",
+   "relationship": "reply_to"
+  },
+  {
+   "source": "c_zaub",
+   "target": "c_ddt_fent",
+   "relationship": "reply_to"
+  },
+  {
+   "source": "c_ole",
+   "target": "c_ddt_fent",
+   "relationship": "reply_to"
+  },
+  {
+   "source": "c_madras",
+   "target": "c_sapphic",
+   "relationship": "reply_to"
+  },
+  {
+   "source": "c_derek",
+   "target": "c_bay",
+   "relationship": "reply_to"
+  },
+  {
+   "source": "c_gbr",
+   "target": "c_hacker",
+   "relationship": "reply_to"
+  },
+  {
+   "source": "c_henry",
+   "target": "c_hacker",
+   "relationship": "reply_to"
+  },
+  {
+   "source": "c_weare",
+   "target": "c_hacker",
+   "relationship": "reply_to"
+  }
+ ]
+}
