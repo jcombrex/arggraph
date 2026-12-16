@@ -1,29 +1,43 @@
 :root {
-  --bg: #0d1117;
-  --panel: #161b22;
-  --line: #30363d;
-  --text: #e6edf3;
-  --dim: #8b949e;
-  --accent: #ff7b1c;
-  --topic: #3fb950;
-  --thread: #58a6ff;
-  --comment: #d29922;
+  --bg: #0d1117; --panel: #161b22; --line: #30363d; --text: #e6edf3; --dim: #8b949e;
+  --accent: #ff7b1c; --topic: #3fb950; --thread: #58a6ff; --comment: #d29922;
 }
 * { box-sizing: border-box; }
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--text);
-  font: 15px/1.5 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-}
-header { padding: 20px 22px 10px; border-bottom: 1px solid var(--line); }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.5 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+header { padding: 18px 22px 10px; border-bottom: 1px solid var(--line); }
 h1 { margin: 0; font-size: 26px; letter-spacing: 1px; }
 h1::after { content: "."; color: var(--accent); }
-h1 .v { font-size: 13px; color: var(--accent); vertical-align: super; letter-spacing: 0; }
-.sub { margin: 4px 0; color: var(--dim); }
+.sub { margin: 4px 0 10px; color: var(--dim); max-width: 980px; }
 .sub a { color: var(--thread); }
+#inputrow { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 6px 0 10px; }
+#thread {
+  flex: 1 1 320px; background: var(--panel); border: 1px solid var(--line); color: var(--text);
+  border-radius: 6px; padding: 9px 12px; font-size: 14px; font-family: ui-monospace, Consolas, monospace;
+}
+#thread:focus { outline: 1px solid var(--accent); }
+#go {
+  background: var(--accent); border: none; color: #160b02; font-weight: 600;
+  border-radius: 6px; padding: 9px 16px; font-size: 14px; cursor: pointer;
+}
+#go:hover { filter: brightness(1.1); }
+.mini { font-size: 12px; color: var(--dim); display: flex; gap: 5px; align-items: center; }
+.mini input {
+  width: 64px; background: var(--panel); border: 1px solid var(--line); color: var(--text);
+  border-radius: 5px; padding: 4px 6px; font-size: 12px;
+}
+#picker { display: flex; flex-direction: column; gap: 6px; max-height: 260px; overflow-y: auto; margin: 4px 0 10px; }
+#picker.hidden, #status.hidden { display: none; }
+.pick {
+  text-align: left; background: var(--panel); border: 1px solid var(--line); border-radius: 6px;
+  padding: 8px 12px; cursor: pointer; color: var(--text); display: flex; flex-direction: column; gap: 2px;
+}
+.pick:hover { border-color: var(--accent); }
+.pick strong { font-size: 13px; }
+.pick .meta { color: var(--dim); font-size: 12px; }
+#status { margin: 4px 0 8px; font-size: 13px; color: var(--dim); }
+#status.err { color: #f85149; }
 .warn {
-  margin: 10px 0 0; padding: 10px 12px; max-width: 900px;
+  margin: 8px 0 0; padding: 10px 12px; max-width: 980px;
   background: #2d2210; border: 1px solid #6e4b0f; border-radius: 6px;
   color: #e3c98a; font-size: 13px;
 }
@@ -52,21 +66,18 @@ h1 .v { font-size: 13px; color: var(--accent); vertical-align: super; letter-spa
   content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%;
   margin-right: 5px; background: var(--c, #888); vertical-align: -1px;
 }
-#board { display: block; width: 100%; height: calc(100vh - 300px); min-height: 420px; background: var(--bg); cursor: grab; }
+#board { display: block; width: 100%; height: calc(100vh - 380px); min-height: 380px; background: var(--bg); cursor: grab; }
 #board:active { cursor: grabbing; }
 #board.nolabels .node text { display: none; }
 .node { cursor: pointer; }
-.node circle { transition: r 0.12s ease, opacity 0.12s ease; }
+.node circle { transition: opacity 0.12s ease; }
 .node:hover circle { stroke: var(--text); stroke-width: 2; }
 .node.selected circle { stroke: var(--accent); stroke-width: 2.5; }
-.node text {
-  fill: var(--text); font-size: 10px; pointer-events: none;
-  paint-order: stroke; stroke: var(--bg); stroke-width: 3px;
-}
+.node text { fill: var(--text); font-size: 10px; pointer-events: none; paint-order: stroke; stroke: var(--bg); stroke-width: 3px; }
 .node.dimmed { opacity: 0.1; }
 .edge { stroke: #3a4149; stroke-width: 1; fill: none; opacity: 0.55; }
 .edge.dimmed { opacity: 0.04; }
-.edge.in_thread { stroke: #21262d; stroke-dasharray: 2 4; }
+.edge.in_thread { stroke-dasharray: 2 4; }
 .edge.hl { opacity: 1; stroke-width: 2; }
 #detail {
   position: fixed; top: 70px; right: 16px; width: 380px; max-width: calc(100vw - 32px);
@@ -81,10 +92,7 @@ h1 .v { font-size: 13px; color: var(--accent); vertical-align: super; letter-spa
 #d-summary { color: #c9d1d9; }
 #d-edges { color: var(--dim); font-size: 12px; }
 #d-url { color: var(--thread); word-break: break-all; font-size: 12px; }
-.comment {
-  background: #0a0e14; border: 1px solid var(--line); border-radius: 6px;
-  padding: 10px 12px; margin: 0 0 10px; font-size: 13px;
-}
+.comment { background: #0a0e14; border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; margin: 0 0 10px; font-size: 13px; }
 .comment.hidden { display: none; }
 .comment .chead { color: var(--dim); font-size: 12px; margin-bottom: 6px; }
 .comment .chead a { color: var(--thread); }
@@ -93,23 +101,19 @@ h1 .v { font-size: 13px; color: var(--accent); vertical-align: super; letter-spa
 #d-ctext a { color: var(--thread); word-break: break-all; }
 #d-ctext i, #d-ctext pre { color: var(--dim); }
 #d-cnote { margin: 6px 0 0; }
-#close {
-  position: absolute; top: 6px; right: 10px; background: none; border: none;
-  color: var(--dim); font-size: 20px; cursor: pointer;
-}
+#close { position: absolute; top: 6px; right: 10px; background: none; border: none; color: var(--dim); font-size: 20px; cursor: pointer; }
 #close:hover { color: var(--text); }
-footer {
-  padding: 10px 22px; border-top: 1px solid var(--line);
-  color: var(--dim); font-size: 12px;
-}
+footer { padding: 10px 22px; border-top: 1px solid var(--line); color: var(--dim); font-size: 12px; }
 footer a { color: var(--thread); }
 @media (max-width: 640px) {
   header { padding: 14px 14px 8px; }
   h1 { font-size: 22px; }
+  #inputrow { flex-direction: column; align-items: stretch; }
+  #go { width: 100%; }
   #controls { padding: 10px 14px; }
   #search { width: 100%; }
   #stance { max-width: 100%; }
-  #board { height: calc(100vh - 380px); min-height: 300px; }
+  #board { height: calc(100vh - 460px); min-height: 280px; }
   #detail { top: auto; bottom: 46px; right: 8px; width: calc(100vw - 16px); max-height: 62vh; }
   footer { padding: 8px 14px; }
 }
