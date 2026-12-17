@@ -171,12 +171,17 @@
   // ---------------- force layout ----------------
   const W = () => svg.clientWidth, H = () => svg.clientHeight;
   const cx = () => W() / 2, cy = () => H() / 2;
-  let raf = null;
+  let raf = null, alpha = 1, lastMove = 0;
+  const ALPHA_MIN = 0.001, ALPHA_DECAY = 0.022;
+  function reheat(a) { alpha = Math.max(alpha, a || 0.3); if (!raf) raf = requestAnimationFrame(loop); }
   function seed() {
     nodes.forEach(n => { n.x = cx() + (Math.random() - 0.5) * W() * 0.7; n.y = cy() + (Math.random() - 0.5) * H() * 0.7; n.vx = 0; n.vy = 0; });
     if (thread) { thread.x = cx(); thread.y = cy(); }
+    alpha = 1;
   }
   function tick() {
+    alpha = Math.max(0, alpha - ALPHA_DECAY); // cool down; forces scale with alpha
+    const a = alpha;
     for (const e of edges) {
       const s = byId.get(e.source), t = byId.get(e.target);
       if (!s || !t) continue;
@@ -187,30 +192,30 @@
       else if (e.relationship === "in_thread") want = 135;
       else if (e.relationship === "reply_to") want = 90;
       else if (edgeFamily(e.relationship) !== "struct") want = 105;
-      const f = (d - want) * 0.045 / d;
+      const f = (d - want) * 0.045 / d * a;
       s.vx += dx * f; s.vy += dy * f;
       t.vx -= dx * f; t.vy -= dy * f;
     }
     for (let i = 0; i < nodes.length; i++) {
       for (let j = i + 1; j < nodes.length; j++) {
-        const a = nodes[i], b = nodes[j];
-        let dx = b.x - a.x, dy = b.y - a.y;
+        const p = nodes[i], q = nodes[j];
+        let dx = q.x - p.x, dy = q.y - p.y;
         let d2 = dx * dx + dy * dy;
         if (d2 < 1) { dx = Math.random() - 0.5; dy = Math.random() - 0.5; d2 = 1; }
-        const f = 2600 / d2, d = Math.sqrt(d2);
-        a.vx -= dx / d * f; a.vy -= dy / d * f;
-        b.vx += dx / d * f; b.vy += dy / d * f;
+        const f = 2600 / d2 * a, d = Math.sqrt(d2);
+        p.vx -= dx / d * f; p.vy -= dy / d * f;
+        q.vx += dx / d * f; q.vy += dy / d * f;
       }
     }
     topicNodes.forEach((n, i) => {
-      const a = (i / Math.max(1, topicNodes.length)) * Math.PI * 2;
-      n.vx += (cx() + Math.cos(a) * Math.min(W(), H()) * 0.40 - n.x) * 0.006;
-      n.vy += (cy() + Math.sin(a) * Math.min(W(), H()) * 0.40 - n.y) * 0.006;
+      const ang = (i / Math.max(1, topicNodes.length)) * Math.PI * 2;
+      n.vx += (cx() + Math.cos(ang) * Math.min(W(), H()) * 0.40 - n.x) * 0.006 * a;
+      n.vy += (cy() + Math.sin(ang) * Math.min(W(), H()) * 0.40 - n.y) * 0.006 * a;
     });
     for (const n of nodes) {
-      if (n === thread) { n.vx += (cx() - n.x) * 0.03; n.vy += (cy() - n.y) * 0.03; }
+      if (n === thread) { n.vx += (cx() - n.x) * 0.03 * a; n.vy += (cy() - n.y) * 0.03 * a; }
       else {
-        n.vx += (cx() - n.x) * 0.012; n.vy += (cy() - n.y) * 0.012;
+        n.vx += (cx() - n.x) * 0.012 * a; n.vy += (cy() - n.y) * 0.012 * a;
         n.vx *= 0.82; n.vy *= 0.82;
       }
       n.x = Math.max(20, Math.min(W() - 20, n.x + n.vx));
@@ -226,7 +231,12 @@
     }
     for (const { n, g } of nodeEls) g.setAttribute("transform", "translate(" + n.x + "," + n.y + ")");
   }
-  function loop() { tick(); draw(); raf = requestAnimationFrame(loop); }
+  function loop() {
+    tick(); draw();
+    // stop the loop once cooled; reheat() restarts it on interaction
+    if (alpha <= ALPHA_MIN && performance.now() - lastMove > 800) { raf = null; return; }
+    raf = requestAnimationFrame(loop);
+  }
 
   // ---------------- render ----------------
   function render() {
@@ -258,7 +268,8 @@
       return { n, g, r };
     });
     seed();
-    if (!raf) loop();
+    alpha = 1;
+    if (!raf) raf = requestAnimationFrame(loop);
     renderTopicbar();
     renderStanceSelect();
     applyFilter();
@@ -267,11 +278,11 @@
   // ---------------- pan & zoom ----------------
   let view = { x: 0, y: 0, k: 1 }, drag = null, moved = false;
   function applyView() { svg.setAttribute("viewBox", view.x + " " + view.y + " " + (W() / view.k) + " " + (H() / view.k)); }
-  svg.addEventListener("pointerdown", ev => { drag = { x: ev.clientX, y: ev.clientY }; moved = false; svg.setPointerCapture(ev.pointerId); });
+  svg.addEventListener("pointerdown", ev => { drag = { x: ev.clientX, y: ev.clientY }; moved = false; lastMove = performance.now(); reheat(0.25); svg.setPointerCapture(ev.pointerId); });
   svg.addEventListener("pointermove", ev => {
     if (!drag) return;
     const dx = ev.clientX - drag.x, dy = ev.clientY - drag.y;
-    if (Math.abs(dx) + Math.abs(dy) > 2) moved = true;
+    if (Math.abs(dx) + Math.abs(dy) > 2) { moved = true; lastMove = performance.now(); reheat(0.12); }
     view.x -= dx / view.k; view.y -= dy / view.k;
     drag = { x: ev.clientX, y: ev.clientY };
     applyView();
@@ -280,6 +291,7 @@
   svg.addEventListener("click", () => { if (!moved) select(null); });
   svg.addEventListener("wheel", ev => {
     ev.preventDefault();
+    lastMove = performance.now(); reheat(0.15);
     const f = ev.deltaY < 0 ? 1.12 : 1 / 1.12;
     view.k = Math.max(0.3, Math.min(5, view.k * f));
     applyView();
